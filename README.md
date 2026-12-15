@@ -1,6 +1,6 @@
 # Opa, tudo bem? Laís Pinto aqui!
 
-### Mobile Developer | Flutter | Firebase | REST API | BLoC | Provider | MobX | MVVM
+### Mobile & Backend Developer | Flutter | Kotlin | Swift | Java | Spring Boot | REST API | Docker
 
 Porto Alegre, Rio Grande do Sul, Brasil
 Aberta a novas oportunidades!
@@ -11,14 +11,15 @@ Aberta a novas oportunidades!
 
 ### Sobre mim
 
-- Atuo como **Desenvolvedora Mobile Flutter**, focada na construção de aplicativos escaláveis, observáveis e resilientes, com forte preocupação em qualidade técnica, experiência do usuário e sustentabilidade de código em ambientes de produção.
-- Experiência com **Flutter, Dart, Android (Kotlin) e iOS (Swift)**, integração com APIs REST e arquitetura limpa.
-- Gerenciamento de estado com **MobX, Provider e BLoC**, práticas de Offline First e sincronização segura de dados.
-- Observabilidade ativa com **Sentry** e **Firebase Crashlytics**, e decisões técnicas baseadas em métricas via **Firebase Analytics** e **Google Analytics**.
+- Sou **Desenvolvedora de Software** com foco em mobile e visão de ponta a ponta, do app ao backend, construindo aplicações escaláveis, observáveis e resilientes.
+- **Mobile:** Flutter e Dart, além de desenvolvimento nativo com **Android (Kotlin)** e **iOS (Swift)**, Clean Architecture e MVVM.
+- **Backend:** desenvolvimento de **APIs REST** com **Java** e **Spring Boot**, bancos de dados relacionais (**SQL**) e containerização com **Docker**. Também uso **Python** para automações.
+- Gerenciamento de estado com **MobX, Provider e BLoC**, práticas de Offline First e sincronização segura de dados com criptografia.
+- Observabilidade de ponta a ponta: **Sentry** e **Firebase Crashlytics** no mobile, **Prometheus, Grafana, Zabbix e InfluxDB** na infraestrutura, e decisões baseadas em métricas com **Firebase Analytics** e **Google Analytics**.
 - Testes automatizados (unitários e de integração) integrados a pipelines de **CI/CD (Azure DevOps)**.
 - Qualidade de código com **SonarQube** para controle de débitos técnicos.
 - **Idiomas:** Português Nativo | Inglês (Elementary).
-- **Status:** Aberta a conversar com recrutadores e empresas que buscam uma pessoa desenvolvedora mobile Flutter com visão de produto e maturidade técnica.
+- **Status:** Aberta a oportunidades como **Desenvolvedora Mobile, Full Stack Mobile ou Backend Java**.
 
 ---
 
@@ -28,26 +29,32 @@ Aberta a novas oportunidades!
 
 [![Mobile](https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,androidstudio)](https://skillicons.dev)
 
-**Backend & Cloud**
+**Backend**
 
-[![Backend](https://skillicons.dev/icons?i=firebase,azure,git,github)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=java,spring,python,mysql,postgres,docker)](https://skillicons.dev)
+
+**Cloud & DevOps**
+
+[![Cloud](https://skillicons.dev/icons?i=firebase,azure,git,github)](https://skillicons.dev)
 
 **Qualidade & Observabilidade**
 
-[![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)](https://sentry.io) [![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)](https://www.sonarsource.com/products/sonarqube/) [![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)](https://analytics.google.com)
+[![Observabilidade](https://skillicons.dev/icons?i=prometheus,grafana)](https://skillicons.dev)
 
-**Gerenciamento de Estado**
+[![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)](https://sentry.io) [![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)](https://www.sonarsource.com/products/sonarqube/) [![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=for-the-badge&logo=zabbix&logoColor=white)](https://www.zabbix.com) [![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)](https://www.influxdata.com) [![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)](https://analytics.google.com)
 
-`MobX` `Provider` `BLoC` `MVVM`
+**Arquitetura & Gerenciamento de Estado**
+
+`Clean Architecture` `MVVM` `MobX` `Provider` `BLoC` `REST`
 
 ---
 
 ### Experiência
 
 - **+A Educação** — Mobile Developer *(nov/2022 - dez/2025)*
-  Squad Core-App: desenvolvimento de apps híbridos (Flutter) e nativos (Kotlin/Swift) para a Plataforma de Experiência de Aprendizagem.
+  Squad Core-App: desenvolvimento de apps híbridos (Flutter) e nativos (Kotlin/Swift) para a Plataforma de Experiência de Aprendizagem, com integração a APIs REST, testes automatizados e CI/CD.
 - **Sicredi** — Estagiária CAS *(abr/2021 - out/2022)*
-  Infraestrutura em cloud, Infra-as-Code, automação e suporte a times de desenvolvimento.
+  Monitoramento e observabilidade de ambientes críticos (Prometheus, Grafana, Zabbix, InfluxDB) e automações em Python e Java.
 - **Getnet Brasil** — Estagiária *(set/2019 - abr/2021)*
   Suporte e desenvolvimento mobile, certificação e testes de aplicativos.
 
